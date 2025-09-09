@@ -1,0 +1,9 @@
+**/vendor/
+**/system/
+**/config/
+**/libraries/
+**/assets/
+**/sql/
+**/.htaccess
+**/*.sql
+/index.php
